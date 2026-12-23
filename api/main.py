@@ -65,7 +65,7 @@ feature_names = json.loads(FEATURES_PATH.read_text())
 def health() -> dict[str, str]:
     return {
         "status": "ok",
-        "service": "telecom-churn-api",
+        "version": "v2",
     }
 
 
